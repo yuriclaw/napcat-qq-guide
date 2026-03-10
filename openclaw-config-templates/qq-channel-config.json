@@ -1,0 +1,29 @@
+{
+  "_说明": "以下内容需要合并到你的 ~/.openclaw/openclaw.json 中",
+
+  "channels.qq": {
+    "enabled": true,
+    "serverUrl": "http://127.0.0.1:3000",
+    "webhookPath": "/qq-webhook",
+    "dmPolicy": "allowlist",
+    "allowFrom": ["YOUR_QQ_NUMBER"],
+    "groupPolicy": "allowlist",
+    "groupAllowFrom": ["YOUR_QQ_NUMBER"],
+    "groups": {
+      "YOUR_GROUP_ID": {
+        "requireMention": false
+      }
+    }
+  },
+
+  "plugins.entries.qq-onebot": {
+    "enabled": true
+  },
+
+  "bindings_添加一条": {
+    "agentId": "YOUR_AGENT_ID",
+    "match": {
+      "channel": "qq"
+    }
+  }
+}

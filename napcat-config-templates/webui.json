@@ -1,0 +1,9 @@
+{
+  "host": "::",
+  "port": 6099,
+  "token": "CHANGE_ME_your_admin_password",
+  "loginRate": 10,
+  "autoLoginAccount": "",
+  "disableWebUI": false,
+  "accessControlMode": "none"
+}
